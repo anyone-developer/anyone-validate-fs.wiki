@@ -1,7 +1,8 @@
-**# input:**
+# input:
 {a,b/{ba1,ba2,bb1,bb2},c,d}/{a.qa.config,b.prd.config}
 
-**# output:**
+# output:
+```
 [
   'a/a.qa.config',
   'a/b.prd.config',
@@ -18,3 +19,4 @@
   'd/a.qa.config',
   'd/b.prd.config'
 ]
+```
